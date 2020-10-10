@@ -39,13 +39,13 @@ provider "azurerm" {
 ```
 
 ## Security Concern
-Network security features could bring extra challenge of local development, you may want to disable it in developing.
+Network security features could bring extra challenge in the local development, you may want to disable them in developing.
 ```
 resource "azurerm_key_vault" "current" {
   ...
 
   network_acls {    
-    default_action            = var.default_acl_action    # Allow in development, Deny in production.
+    default_action            = var.default_acl_action    # Allow in development, Deny in cloud
   }
 }
 ```
