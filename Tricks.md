@@ -57,7 +57,7 @@ HCL is a declarative language, therefore it's understandable lacking certain typ
 
    Since for_each is only support a few types, you could use toset() function to covert the origin variable.
 
-## 2. If Conditional
+## 2. If Condition
    count parameter
    Terraform does not support if statement that it is crucial to build a resusable module. However, it can be accomplied by using the count parameter.
    For example, if a Resoruce Group is built in integration testing, you may want to write code like below.
