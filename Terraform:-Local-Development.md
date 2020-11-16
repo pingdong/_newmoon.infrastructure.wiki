@@ -12,7 +12,7 @@ az account set --subscription="<subscription_id>"
 
 Initial workspace
 ```
-terraform init
+terraform init -backend=false
 ```
 
 Building resources
